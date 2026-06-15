@@ -13,11 +13,7 @@ public class StudentController {
 	
 	@GetMapping("/save")
 	public String createStudent() {
-//		req.setAge(req.getAge());
-//		req.setName(req.getName());
-		
-		//return ResponseEntity.status(200).body("api created.....");
-		return "api created";
+		return "api created successfully";
 	}
 	
 
